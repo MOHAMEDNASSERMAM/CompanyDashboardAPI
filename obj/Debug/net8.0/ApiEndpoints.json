@@ -1,0 +1,68 @@
+[
+  {
+    "ContainingType": "CompanyDashboardAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CompanyDashboardAPI.Controllers.DashboardController",
+    "Method": "GetApplicantSummary",
+    "RelativePath": "api/Dashboard/applicants-summary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CompanyDashboardAPI.Controllers.DashboardController",
+    "Method": "GetJobListingStats",
+    "RelativePath": "api/Dashboard/job-listing-stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CompanyDashboardAPI.Controllers.DashboardController",
+    "Method": "GetOpenJobsCount",
+    "RelativePath": "api/Dashboard/open-jobs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CompanyDashboardAPI.Controllers.DashboardController",
+    "Method": "GetStats",
+    "RelativePath": "api/Dashboard/stats",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "days",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CompanyDashboardAPI.Controllers.DashboardController",
+    "Method": "GetLatestUpdates",
+    "RelativePath": "api/Dashboard/updates",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
